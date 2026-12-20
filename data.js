@@ -65,4 +65,4 @@ const DOCUMENTS = [
    Laisse null tant que tu n'as pas créé ton projet : le site marche comme avant.
    Ensuite remplace null par l'objet donné par Firebase, par exemple :
    const FIREBASE_CONFIG = { apiKey: "...", authDomain: "...", projectId: "...", appId: "..." }; */
-const FIREBASE_CONFIG = rules_version = null;
+const FIREBASE_CONFIG = null;
